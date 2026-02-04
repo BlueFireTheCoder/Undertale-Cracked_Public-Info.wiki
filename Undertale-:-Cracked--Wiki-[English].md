@@ -1,4 +1,4 @@
-# Welcome to the English version of the Undertale : Cracked (Undertale AU) wiki
+# Welcome to the English version of the Undertale : Cracked wiki
 
 ### Please select the information category
 
@@ -10,7 +10,7 @@
 
 ***
 
-* [Game Plot (Warning: May contain spoilers!)](url) [in-development]
+* [Game Plot](url) **Warning: May contain spoilers!** [in-development]
 
 ***
 
