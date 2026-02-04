@@ -6,6 +6,6 @@
 
 
 ### First, select the wiki language.
-[EN-English](url)
+[EN-English](https://github.com/BlueFireTheCoder/Undertale-Cracked_Public-Info/wiki/Undertale-:-Cracked--Wiki-%5BEnglish%5D)
 
 [RU-Russian](url)
