@@ -25,7 +25,3 @@
 
 
 * [Development history](url) [in-development]
-
-***
-
-* [Game Documentation (for Developers)](url) [in-development]
