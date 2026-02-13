@@ -24,4 +24,4 @@
 ***
 
 
-* [История разработки](url) [в разработке]
+* [История разработки](https://github.com/BlueFireTheCoder/Undertale-Cracked_Public-Info/wiki/history) [в разработке]
